@@ -8,7 +8,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // anyType is the reflect.Type of interface{}, used as tool handlers' result type.

@@ -4,7 +4,7 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // Handler processes a single request represented by a [MiddlewareContext] and

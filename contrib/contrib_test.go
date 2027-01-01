@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
-	"github.com/malcolmston/fastmcp/contrib"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
+	"goported.com/fastmcp/contrib"
 )
 
 type textArgs struct {

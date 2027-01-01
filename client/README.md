@@ -1,6 +1,6 @@
 # client — standard-library-only Model Context Protocol client for talking to MCP servers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/client.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/client)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/client.svg)](https://pkg.go.dev/goported.com/fastmcp/client)
 
 Package client is a standard-library-only Model Context Protocol client for
 talking to MCP servers, including those built with the parent fastmcp package.
@@ -12,11 +12,11 @@ transport (`NewHTTP`).
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/client"
+import "goported.com/fastmcp/client"
 ```
 
 ## Usage
@@ -123,10 +123,10 @@ user-7
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/client).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/client).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

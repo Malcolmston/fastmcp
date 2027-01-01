@@ -10,7 +10,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const FASTMCP: Lib = {
   id:"fastmcp", name:"fastmcp", icon:'<i class="fa-solid fa-plug"></i>', accent:"#a58bff",
-  pkg:"github.com/malcolmston/fastmcp", node:"jlowin/fastmcp",
+  pkg:"goported.com/fastmcp", node:"jlowin/fastmcp",
   repo:"https://github.com/malcolmston/fastmcp", docs:"https://malcolmston.github.io/fastmcp/",
   tagline:"Model Context Protocol servers in Go.",
   blurb:"A from-scratch, standard-library-only Go framework for building Model Context Protocol (MCP) servers, "+
@@ -48,7 +48,7 @@ def add(a: int, b: int) -> int:
 if __name__ == "__main__":
     mcp.run()`,
   go_code:
-`import "github.com/malcolmston/fastmcp"
+`import "goported.com/fastmcp"
 
 type AddArgs struct {
     A int \`json:"a"\`

@@ -1,6 +1,6 @@
 # contrib — provides optional, higher-level utilities built on top of the stdlib-only FastMCP Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/contrib.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/contrib)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/contrib.svg)](https://pkg.go.dev/goported.com/fastmcp/contrib)
 
 Package contrib provides optional, higher-level utilities built on top of the
 stdlib-only FastMCP Go port. It mirrors the spirit of Python FastMCP 2.x's
@@ -18,11 +18,11 @@ bounded concurrency and error aggregation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/contrib"
+import "goported.com/fastmcp/contrib"
 ```
 
 ## Usage
@@ -167,10 +167,10 @@ fail: boom (isError=true)
 `ErrSkipped`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/contrib).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/contrib).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

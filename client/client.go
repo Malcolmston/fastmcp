@@ -32,7 +32,7 @@ import (
 	"os/exec"
 	"sync/atomic"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // SamplingHandler answers a server's sampling/createMessage request. It receives

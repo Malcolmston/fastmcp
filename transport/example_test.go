@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/transport"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/transport"
 )
 
 // Example connects a client to a server entirely in-process, with no sockets,

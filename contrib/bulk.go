@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
 )
 
 // DefaultCallsToolName is the meta-tool name used to invoke a heterogeneous list

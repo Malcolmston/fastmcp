@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
-	"github.com/malcolmston/fastmcp/proxy"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
+	"goported.com/fastmcp/proxy"
 )
 
 // addArgs is the input struct for the backend "add" tool.

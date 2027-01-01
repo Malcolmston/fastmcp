@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // resourceURI derives the URI (or URI template) a resource is exposed under from

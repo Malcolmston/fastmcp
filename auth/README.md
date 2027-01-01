@@ -1,6 +1,6 @@
 # auth — adds token-based authentication to FastMCP servers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/auth.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/auth)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/auth.svg)](https://pkg.go.dev/goported.com/fastmcp/auth)
 
 Package auth adds token-based authentication to FastMCP servers, mirroring the
 authentication support of Python's FastMCP 2.x.
@@ -15,11 +15,11 @@ material supplied as a shared secret, an RSA public key, or a JSON Web Key Set
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/auth"
+import "goported.com/fastmcp/auth"
 ```
 
 ## Usage
@@ -182,10 +182,10 @@ metadata: https://mcp.example.com/.well-known/oauth-protected-resource
 `ErrNoToken`, `ErrInvalidToken`, `ErrExpiredToken`, `ErrInsufficientScope`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/auth).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/auth).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

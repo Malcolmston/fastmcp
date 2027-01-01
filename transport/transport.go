@@ -4,8 +4,8 @@ import (
 	"context"
 	"io"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
 )
 
 // Transport is an in-process bridge between a [fastmcp.Server] and a

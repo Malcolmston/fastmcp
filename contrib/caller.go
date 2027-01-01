@@ -5,8 +5,8 @@ import (
 	"errors"
 	"io"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
 )
 
 // BulkToolCaller registers bulk meta-tools onto a [fastmcp.Server], allowing a

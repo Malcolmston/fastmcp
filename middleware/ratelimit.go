@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // CodeRateLimited is the JSON-RPC error code returned when a request is rejected

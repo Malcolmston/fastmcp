@@ -1,6 +1,6 @@
 # openapi — generates a Model Context Protocol server from an OpenAPI 3 document
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/openapi.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/openapi)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/openapi.svg)](https://pkg.go.dev/goported.com/fastmcp/openapi)
 
 Package openapi generates a Model Context Protocol server from an OpenAPI 3
 document, mirroring FastMCP 2.x's FastMCP.from_openapi. Given a specification
@@ -17,11 +17,11 @@ references (into #/components/...) are resolved within the document.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/openapi"
+import "goported.com/fastmcp/openapi"
 ```
 
 ## Usage
@@ -139,10 +139,10 @@ upstream := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *h
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/openapi).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/openapi).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

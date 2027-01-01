@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
-	"github.com/malcolmston/fastmcp/proxy"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
+	"goported.com/fastmcp/proxy"
 )
 
 // Example wraps an in-process backend server with a proxy and calls a tool

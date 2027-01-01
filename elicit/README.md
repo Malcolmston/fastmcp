@@ -1,9 +1,9 @@
 # elicit — implements Model Context Protocol elicitation for servers built with the parent
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/elicit.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/elicit)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/elicit.svg)](https://pkg.go.dev/goported.com/fastmcp/elicit)
 
 Package elicit implements Model Context Protocol elicitation for servers built
-with the parent github.com/malcolmston/fastmcp package: a server that, in the
+with the parent goported.com/fastmcp package: a server that, in the
 middle of handling a request, asks the connected client to collect structured
 input from its user and return it.
 
@@ -19,11 +19,11 @@ Action is accept, decline, or cancel.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/elicit"
+import "goported.com/fastmcp/elicit"
 ```
 
 ## Usage
@@ -39,7 +39,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/malcolmston/fastmcp/elicit"
+	"goported.com/fastmcp/elicit"
 )
 
 // exampleClient is a minimal [elicit.Requester]: it stands in for the connected
@@ -152,10 +152,10 @@ trip: Paris for 2 nights
 `ErrNoRequester`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/elicit).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/elicit).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

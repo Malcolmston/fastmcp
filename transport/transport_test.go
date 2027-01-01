@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
-	"github.com/malcolmston/fastmcp/transport"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
+	"goported.com/fastmcp/transport"
 )
 
 // addArgs is the input struct for the demo "add" tool.

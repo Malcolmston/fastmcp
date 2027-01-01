@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/mount"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/mount"
 )
 
 // Example mounts a child server onto a parent under a prefix and calls the

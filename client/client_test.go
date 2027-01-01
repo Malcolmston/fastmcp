@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
 )
 
 // pipePair connects a Client to a Server over two in-memory pipes and serves the

@@ -5,7 +5,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp/client"
 )
 
 // RetryPolicy controls how [Retry] re-attempts a failing tool call.

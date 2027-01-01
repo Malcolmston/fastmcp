@@ -5,10 +5,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/fastmcp',
+  module: 'goported.com/fastmcp',
   packages: [
     {
-      importPath: 'github.com/malcolmston/fastmcp',
+      importPath: 'goported.com/fastmcp',
       name: 'fastmcp',
       synopsis: 'Package fastmcp is a standard-library-only Go framework for MCP servers.',
       doc: 'Package fastmcp is a standard-library-only Go framework for MCP servers.',

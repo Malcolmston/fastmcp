@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	fastmcp "github.com/malcolmston/fastmcp"
+	fastmcp "goported.com/fastmcp"
 )
 
 func TestProtect(t *testing.T) {

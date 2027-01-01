@@ -1,3 +1,3 @@
-module github.com/malcolmston/fastmcp
+module goported.com/fastmcp
 
 go 1.24

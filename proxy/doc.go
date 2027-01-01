@@ -3,7 +3,7 @@
 // of Python FastMCP 2.x's FastMCP.as_proxy.
 //
 // A proxy is created with [New], which takes an already-constructed
-// [github.com/malcolmston/fastmcp/client.Client] connected to the backend. New
+// [goported.com/fastmcp/client.Client] connected to the backend. New
 // performs the MCP handshake (unless [WithoutInitialize] is given), discovers
 // the backend's tools, resources and prompts through the client's list calls,
 // and registers a matching handler for each on a fresh
@@ -41,7 +41,7 @@
 // The client API used to reach the backend is read-only and exposes no
 // resources/templates/list call, so resource templates cannot be discovered
 // automatically. Declare any templates to proxy explicitly with
-// [WithResourceTemplates]. Because the parent [github.com/malcolmston/fastmcp]
+// [WithResourceTemplates]. Because the parent [goported.com/fastmcp]
 // package derives a tool's JSON input schema by reflection from Go types,
 // proxied tools advertise a permissive object schema; arguments are forwarded
 // unchanged and validated by the backend.
@@ -52,6 +52,6 @@
 // transport the client supports. For tests and embedding, the cleanest wiring
 // is to expose a backend [github.com/malcolmston/fastmcp.Server] over
 // net/http/httptest using its HTTPHandler and point a
-// [github.com/malcolmston/fastmcp/client.NewHTTP] client at it; see the package
+// [goported.com/fastmcp/client.NewHTTP] client at it; see the package
 // example.
 package proxy

@@ -3,8 +3,8 @@
 [![Go Test](https://github.com/Malcolmston/fastmcp/actions/workflows/go-test.yml/badge.svg)](https://github.com/Malcolmston/fastmcp/actions/workflows/go-test.yml)
 [![Go Lint](https://github.com/Malcolmston/fastmcp/actions/workflows/go-lint.yml/badge.svg)](https://github.com/Malcolmston/fastmcp/actions/workflows/go-lint.yml)
 [![Go Vuln](https://github.com/Malcolmston/fastmcp/actions/workflows/go-vuln.yml/badge.svg)](https://github.com/Malcolmston/fastmcp/actions/workflows/go-vuln.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp)
-[![Go Report Card](https://goreportcard.com/badge/github.com/malcolmston/fastmcp)](https://goreportcard.com/report/github.com/malcolmston/fastmcp)
+[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp.svg)](https://pkg.go.dev/goported.com/fastmcp)
+[![Go Report Card](https://goreportcard.com/badge/goported.com/fastmcp)](https://goreportcard.com/report/goported.com/fastmcp)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Malcolmston/fastmcp)](go.mod)
 [![Release](https://img.shields.io/github/v/release/Malcolmston/fastmcp?sort=semver)](https://github.com/Malcolmston/fastmcp/releases)
 [![Last Commit](https://img.shields.io/github/last-commit/Malcolmston/fastmcp)](https://github.com/Malcolmston/fastmcp/commits)
@@ -18,7 +18,7 @@ A from-scratch, standard-library-only Go framework for building Model Context Pr
 ## Installation
 
 ```sh
-go get github.com/malcolmston/fastmcp
+go get goported.com/fastmcp
 ```
 
 ## Quick start
@@ -32,7 +32,7 @@ import (
 	"context"
 	"log"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // AddArgs are the tool arguments. Field tags drive the reflected JSON schema.
@@ -171,7 +171,7 @@ The [`client`](client) package talks to any MCP server. Connect over stdio
 (attach to a reader/writer pair or spawn a subprocess) or Streamable HTTP:
 
 ```go
-import "github.com/malcolmston/fastmcp/client"
+import "goported.com/fastmcp/client"
 
 // Spawn a server process and talk to it over its stdio.
 c, err := client.NewCommand(ctx, "./my-mcp-server", nil)
@@ -203,9 +203,9 @@ runnable examples. Import the ones you need:
 
 ```go
 import (
-    "github.com/malcolmston/fastmcp"
-    "github.com/malcolmston/fastmcp/auth"
-    "github.com/malcolmston/fastmcp/middleware"
+    "goported.com/fastmcp"
+    "goported.com/fastmcp/auth"
+    "goported.com/fastmcp/middleware"
 )
 ```
 
@@ -234,7 +234,7 @@ import (
 
 ## Documentation
 
-- Full API reference on [pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp).
+- Full API reference on [pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp).
 - Docs site: <https://go-malcolms-projects-18e573c3.vercel.app/lib/fastmcp>.
 
 ## License

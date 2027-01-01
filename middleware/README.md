@@ -1,9 +1,9 @@
 # middleware — provides a server-side middleware pipeline for the FastMCP Go framework
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/middleware.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/middleware)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/middleware.svg)](https://pkg.go.dev/goported.com/fastmcp/middleware)
 
 Package middleware provides a server-side middleware pipeline for the FastMCP
-Go framework (github.com/malcolmston/fastmcp), mirroring the middleware system
+Go framework (goported.com/fastmcp), mirroring the middleware system
 of Python's FastMCP 2.x.
 
 A `Middleware` intercepts Model Context Protocol requests as they flow through
@@ -17,11 +17,11 @@ exactly like classic HTTP middleware.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/middleware"
+import "goported.com/fastmcp/middleware"
 ```
 
 ## Usage
@@ -252,10 +252,10 @@ metrics total: 1
 `CodeRateLimited`, `DefaultMaskedMessage`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/middleware).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/middleware).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

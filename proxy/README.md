@@ -1,13 +1,13 @@
 # proxy — builds a FastMCP server that transparently forwards every request to a backend Model
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/proxy.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/proxy)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/proxy.svg)](https://pkg.go.dev/goported.com/fastmcp/proxy)
 
 Package proxy builds a FastMCP server that transparently forwards every
 request to a backend Model Context Protocol server, mirroring the behaviour of
 Python FastMCP 2.x's FastMCP.as_proxy.
 
 A proxy is created with `New`, which takes an already-constructed
-`github.com/malcolmston/fastmcp/client.Client` connected to the backend. New
+`goported.com/fastmcp/client.Client` connected to the backend. New
 performs the MCP handshake (unless `WithoutInitialize` is given), discovers
 the backend's tools, resources and prompts through the client's list calls,
 and registers a matching handler for each on a fresh
@@ -18,11 +18,11 @@ the backend's tools, resources and prompts as if they were local.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/proxy"
+import "goported.com/fastmcp/proxy"
 ```
 
 ## Usage
@@ -109,10 +109,10 @@ ctx := context.Background()
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/proxy).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/proxy).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -11,8 +11,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/openapi"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/openapi"
 )
 
 // specJSON is a small hand-written OpenAPI 3.0 document exercising a GET with

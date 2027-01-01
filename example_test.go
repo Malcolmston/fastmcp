@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // ExampleServer_ServeStdio demonstrates driving a FastMCP server over the stdio

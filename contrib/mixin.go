@@ -1,6 +1,6 @@
 package contrib
 
-import "github.com/malcolmston/fastmcp"
+import "goported.com/fastmcp"
 
 // MCPMixin groups a set of related tool registrations behind an optional common
 // name prefix, so a reusable feature can define its tools once and mount them

@@ -6,9 +6,9 @@ import (
 	"io"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
-	"github.com/malcolmston/fastmcp/contrib"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
+	"goported.com/fastmcp/contrib"
 )
 
 // Example builds a small server with two tools — one that succeeds and one that

@@ -3,7 +3,7 @@ package middleware
 import (
 	"time"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // timingKey is the value-store key under which [Timing] records each request's

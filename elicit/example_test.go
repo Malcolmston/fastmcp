@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/malcolmston/fastmcp/elicit"
+	"goported.com/fastmcp/elicit"
 )
 
 // exampleClient is a minimal [elicit.Requester]: it stands in for the connected

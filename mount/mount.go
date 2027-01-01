@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // ResourcePrefixStyle selects how a child resource URI is rewritten when it is

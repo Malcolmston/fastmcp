@@ -16,7 +16,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // AddArgs are the arguments for the add tool. Field tags drive the generated

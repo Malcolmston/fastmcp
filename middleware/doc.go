@@ -1,5 +1,5 @@
 // Package middleware provides a server-side middleware pipeline for the FastMCP
-// Go framework (github.com/malcolmston/fastmcp), mirroring the middleware system
+// Go framework (goported.com/fastmcp), mirroring the middleware system
 // of Python's FastMCP 2.x.
 //
 // # Overview

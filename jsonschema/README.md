@@ -1,6 +1,6 @@
 # jsonschema — provides a small, standard-library-only JSON Schema builder and validator
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/jsonschema.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/jsonschema)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/jsonschema.svg)](https://pkg.go.dev/goported.com/fastmcp/jsonschema)
 
 Package jsonschema provides a small, standard-library-only JSON Schema builder
 and validator.
@@ -14,11 +14,11 @@ for the Go port with no third-party dependencies.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/jsonschema"
+import "goported.com/fastmcp/jsonschema"
 ```
 
 ## Exported surface
@@ -94,10 +94,10 @@ import "github.com/malcolmston/fastmcp/jsonschema"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/jsonschema).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/jsonschema).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

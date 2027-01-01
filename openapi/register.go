@@ -11,7 +11,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // registerTool synthesizes a struct-typed handler for a route and registers it

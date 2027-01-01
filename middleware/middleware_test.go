@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // req builds a synthetic request MiddlewareContext for method.

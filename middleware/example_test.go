@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/middleware"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/middleware"
 )
 
 // Example builds a middleware chain, drives a synthetic request through it, and

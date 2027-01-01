@@ -1,6 +1,6 @@
 # mcperror — provides the JSON-RPC 2.0 and Model Context Protocol error taxonomy as typed Go errors
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/mcperror.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/mcperror)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/mcperror.svg)](https://pkg.go.dev/goported.com/fastmcp/mcperror)
 
 Package mcperror provides the JSON-RPC 2.0 and Model Context Protocol error
 taxonomy as typed Go errors, using only the standard library.
@@ -16,11 +16,11 @@ participates in errors.Is/errors.As.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/mcperror"
+import "goported.com/fastmcp/mcperror"
 ```
 
 ## Exported surface
@@ -66,10 +66,10 @@ import "github.com/malcolmston/fastmcp/mcperror"
 `CodeParseError`, `CodeInvalidRequest`, `CodeMethodNotFound`, `CodeInvalidParams`, `CodeInternalError`, `CodeResourceNotFound`, `CodeRequestCancelled`, `CodeRequestTimeout`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/mcperror).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/mcperror).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

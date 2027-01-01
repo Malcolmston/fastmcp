@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/malcolmston/fastmcp/auth"
+	"goported.com/fastmcp/auth"
 )
 
 // Example demonstrates protecting an HTTP handler with a static bearer token and

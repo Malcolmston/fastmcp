@@ -1,5 +1,5 @@
 // Package elicit implements Model Context Protocol elicitation for servers built
-// with the parent github.com/malcolmston/fastmcp package: a server that, in the
+// with the parent goported.com/fastmcp package: a server that, in the
 // middle of handling a request, asks the connected client to collect structured
 // input from its user and return it.
 //

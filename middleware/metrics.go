@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // MethodStats holds the accumulated counters for a single method.

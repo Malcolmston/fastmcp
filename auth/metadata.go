@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	fastmcp "github.com/malcolmston/fastmcp"
+	fastmcp "goported.com/fastmcp"
 )
 
 // WellKnownPath is the standard path (RFC 9728) at which a protected resource

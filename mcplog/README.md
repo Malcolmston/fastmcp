@@ -1,6 +1,6 @@
 # mcplog — implements the Model Context Protocol logging model
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/mcplog.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/mcplog)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/mcplog.svg)](https://pkg.go.dev/goported.com/fastmcp/mcplog)
 
 Package mcplog implements the Model Context Protocol logging model — the RFC
 5424 severity levels used by logging/setLevel and the notifications/message
@@ -15,11 +15,11 @@ port can offer the same capability over any transport.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/mcplog"
+import "goported.com/fastmcp/mcplog"
 ```
 
 ## Exported surface
@@ -79,10 +79,10 @@ import "github.com/malcolmston/fastmcp/mcplog"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/mcplog).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/mcplog).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

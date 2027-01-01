@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/mount"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/mount"
 )
 
 // weatherServer builds a child server offering a tool, a resource, a resource

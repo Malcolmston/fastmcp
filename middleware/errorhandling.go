@@ -3,7 +3,7 @@ package middleware
 import (
 	"fmt"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // DefaultMaskedMessage is the client-facing message substituted for masked

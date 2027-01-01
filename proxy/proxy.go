@@ -5,8 +5,8 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/malcolmston/fastmcp"
-	"github.com/malcolmston/fastmcp/client"
+	"goported.com/fastmcp"
+	"goported.com/fastmcp/client"
 )
 
 // TemplateSpec declares a resource template to proxy. Because the client API is

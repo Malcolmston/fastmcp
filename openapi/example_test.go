@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"strings"
 
-	"github.com/malcolmston/fastmcp/openapi"
+	"goported.com/fastmcp/openapi"
 )
 
 // Example builds an MCP server from a tiny OpenAPI document, points its

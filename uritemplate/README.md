@@ -1,6 +1,6 @@
 # uritemplate — implements RFC 6570 URI Templates using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/uritemplate.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/uritemplate)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/uritemplate.svg)](https://pkg.go.dev/goported.com/fastmcp/uritemplate)
 
 Package uritemplate implements RFC 6570 URI Templates using only the Go
 standard library.
@@ -14,11 +14,11 @@ third-party dependency.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/uritemplate"
+import "goported.com/fastmcp/uritemplate"
 ```
 
 ## Exported surface
@@ -55,10 +55,10 @@ import "github.com/malcolmston/fastmcp/uritemplate"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/uritemplate).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/uritemplate).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

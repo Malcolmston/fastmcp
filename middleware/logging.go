@@ -5,7 +5,7 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/malcolmston/fastmcp"
+	"goported.com/fastmcp"
 )
 
 // Logging is a [Middleware] that emits a structured log record for each request

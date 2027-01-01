@@ -1,6 +1,6 @@
 # mount — composes FastMCP servers, mirroring the server-composition features of Python's FastMCP
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/fastmcp/mount.svg)](https://pkg.go.dev/github.com/malcolmston/fastmcp/mount)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/fastmcp/mount.svg)](https://pkg.go.dev/goported.com/fastmcp/mount)
 
 Package mount composes FastMCP servers, mirroring the server-composition
 features of Python's FastMCP 2.x: import_server and mount.
@@ -14,11 +14,11 @@ single endpoint serves the union of their capabilities.
 ## Install
 
 ```sh
-go get github.com/malcolmston/fastmcp@v0.4.0
+go get goported.com/fastmcp@v0.5.0
 ```
 
 ```go
-import "github.com/malcolmston/fastmcp/mount"
+import "goported.com/fastmcp/mount"
 ```
 
 ## Usage
@@ -104,10 +104,10 @@ child says: hi
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/fastmcp/mount).
+[pkg.go.dev](https://pkg.go.dev/goported.com/fastmcp/mount).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/fastmcp`](..).
+MIT, as part of [`goported.com/fastmcp`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.
